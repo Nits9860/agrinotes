@@ -3,10 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SKUAST-K Agriculture Notes</title>
+  <title>Agrinotes</title>
+  <style>
+    /* Background gradient */
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #d1f7ff, #f0e6ff, #ffe5f7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #222;
+      margin-bottom: 1rem;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    /* Glassy container */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      border-radius: 24px;
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      background: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+      max-width: 900px;
+      width: 90%;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      color: #222;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.6);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      margin-top: 30px;
+      color: #444;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to SKUAST-K Agriculture Notes</h1>
-  <p>Site under setup...</p>
+  <h1>📘 Agrinotes</h1>
+  <div class="container">
+    <a href="notes/1st_year/" class="card">🌱 1st Year Notes</a>
+    <a href="notes/2nd_year/" class="card">🌿 2nd Year Notes</a>
+    <a href="notes/3rd_year/" class="card">🌾 3rd Year Notes</a>
+    <a href="notes/4th_year/" class="card">🌳 4th Year Notes</a>
+  </div>
+  <footer>Made with ❤️ for Agriculture Students</footer>
 </body>
 </html>
